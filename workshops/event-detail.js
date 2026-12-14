@@ -1,5 +1,4 @@
 const events = {
-  "mosaik-flaschenlampe": { name: "Mosaik-Flaschen-Lampe", description: "Gestalte aus einer Flasche, buntem Mosaik und einem kleinen Lampenschirm Deine eigene Lampe – auch als persönliche Weihnachtsgeschenkidee.", image: "workshop-mosaik-flaschenlampe-atelier.jpg", startDate: "2026-12-11T16:30:00+01:00", endDate: "2026-12-11T19:00:00+01:00", bookingDateLabel: "11. Dezember 2026, 16:30–19:00 Uhr oder 19:00–21:30 Uhr", price: "49", sessions: [{ startDate: "2026-12-11T16:30:00+01:00", endDate: "2026-12-11T19:00:00+01:00", availability: "https://schema.org/InStock", remainingCapacity: 2 }, { startDate: "2026-12-11T19:00:00+01:00", endDate: "2026-12-11T21:30:00+01:00", availability: "https://schema.org/InStock", remainingCapacity: 5 }] },
   "retreat-ulrichshusen": { name: "Bloom & Balance Retreat", description: "Drei Tage mit Bewegung, Körperwahrnehmung, Kreativität und Erholung auf Schloss Ulrichshusen.", image: "retreat-flowers-lake-1400.jpg", startDate: "2027-04-02T12:00:00+02:00", endDate: "2027-04-04T16:00:00+02:00", retreat: true, offers: [{ name: "Einzelzimmer", price: "1499" }, { name: "Doppelzimmer pro Person", price: "1299" }] }
 };
 
